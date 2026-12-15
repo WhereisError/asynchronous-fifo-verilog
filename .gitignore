@@ -1,0 +1,17 @@
+# Simulation outputs
+*.out
+*.vcd
+*.vvp
+*.lxt2
+
+# Vivado artifacts
+*.jou
+*.log
+*.str
+*.wdb
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
